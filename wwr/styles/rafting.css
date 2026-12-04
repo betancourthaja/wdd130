@@ -1,11 +1,11 @@
 :root {
-    --primary-color: #0d4737;
+    --primary-color: hsl(163, 69%, 16%);
     /* deep pine */
-    --secondary-color: #4b7f63;
+    --secondary-color: hsl(148, 26%, 40%);
     /* moss sage */
-    --accent-color: #b84a27;
+    --accent-color: hsl(14, 65%, 44%);
     /* canyon terracotta */
-    --white-text-color: #f4f6f4;
+    --white-text-color: hsl(120, 10%, 96%);
     --heading-font: "Avantgarde",
         "TeX Gyre Adventor",
         "URW Gothic L",
