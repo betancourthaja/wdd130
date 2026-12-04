@@ -14,7 +14,7 @@
         sans-serif;
     --border-radius-image: 10px;
     --gray-border: 1px solid hsla(0, 0%, 50%, 1);
-    --small-shadow: 2px 2px 2px rgb(0 0 0 / 0.5);
+    --small-shadow: 2px 2px 2px hsla(0, 0%, 0%, 0.5);
     --linear-gradient-background: linear-gradient(315deg, var(--secondary-color), var(--primary-color));
 }
 
@@ -122,16 +122,16 @@ button {
     justify-self: center;
     padding: 0.5rem;
     font-weight: 600;
-    border: 1px solid #0d4737;
+    border: 1px solid var(--primary-color);
     box-shadow: var(--small-shadow);
-    background-color: #4b7f63;
+    background-color: var(--secondary-color);
     cursor: pointer;
 }
 
 button:hover,
 button:focus-visible {
-    background-color: #0d4737;
-    color: #f4f6f4;
+    background-color: var(--primary-color);
+    color: var(--white-text-color);
 }
 
 nav,
@@ -298,7 +298,7 @@ footer p {
 }
 
 .company-information p {
-    color: #b84a27;
+    color: var(--accent-color);
     font-weight: 600;
     text-align: center;
     margin: 0;
