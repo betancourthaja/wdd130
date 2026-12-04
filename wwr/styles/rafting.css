@@ -78,6 +78,61 @@ h2 {
     font-size: 2rem;
 }
 
+iframe {
+    width: 100%;
+}
+
+form {
+    width: 100%;
+    display: grid;
+    gap: 0.5rem;
+}
+
+label {
+    display: block;
+    padding-right: 0.5rem;
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    font-size: medium;
+    padding: 0.5rem;
+    border: 1px solid hsla(0, 0%, 50%, 1);
+    border-radius: 0.5rem;
+    font-family: var(--body-font);
+}
+
+input[type="checkbox"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    vertical-align: bottom;
+}
+
+textarea {
+    max-width: 515px;
+    max-height: 500px;
+    min-width: 100px;
+    min-height: 30px;
+}
+
+button {
+    justify-self: center;
+    padding: 0.5rem;
+    font-weight: 600;
+    border: 1px solid #0d4737;
+    box-shadow: var(--small-shadow);
+    background-color: #4b7f63;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: #0d4737;
+    color: #f4f6f4;
+}
+
 nav,
 p,
 section,
@@ -190,4 +245,32 @@ footer p {
 .socialmedia img {
     width: 30px;
     height: auto;
+}
+
+.company-information p {
+    color: #b84a27;
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+    padding: 0.2rem;
+}
+
+.map-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.for-item {
+    display: grid;
+    align-items: center;
+}
+
+.label-wide {
+    grid-template-columns: 1fr 10fr;
+    align-content: center;
+}
+
+.label-narrow {
+    grid-template-columns: 1fr 3fr;
 }
