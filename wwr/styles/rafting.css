@@ -30,9 +30,12 @@ body {
 }
 
 header,
-main,
 footer {
-    width: 840px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+main {
     margin: 0 auto;
 }
 
@@ -135,9 +138,13 @@ button:focus-visible {
     color: var(--white-text-color);
 }
 
+section {
+    width: 840px;
+    margin: 0 auto;
+}
+
 nav,
 p,
-section,
 article {
     margin: 16px;
     padding: 8px;
@@ -164,7 +171,8 @@ footer p {
 .hero img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 500px;
+    object-fit: cover;
 }
 
 .hero h1 {
@@ -178,8 +186,10 @@ footer p {
 }
 
 .hero article {
+    max-width: 840px;
+    height: 7.5rem;
     position: absolute;
-    bottom: 0;
+    bottom: 1rem;
     padding: 2px;
     opacity: 0.85;
     color: var(--white-text-color);
@@ -189,6 +199,7 @@ footer p {
 }
 
 .hero article img {
+    height: 5rem;
     float: right;
     width: 80px;
     margin: 1.25rem 1.5rem 1.25rem 0.75rem;
@@ -394,4 +405,13 @@ footer p {
 .cards a:focus-visible {
     background-color: var(--primary-color);
     color: var(--white-text-color);
+}
+
+.newsletter {
+    width: 30rem;
+    padding: 1rem;
+    margin: 1rem auto 2.5rem;
+    border: var(--gray-border);
+    border-radius: var(--border-radius-image);
+    background-color: var(--white-text-color);
 }
