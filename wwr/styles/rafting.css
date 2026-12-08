@@ -240,6 +240,11 @@ footer p {
     grid-column: span 5;
 }
 
+.adventures figure {
+    display: grid;
+    place-items: center;
+}
+
 .adventures img {
     width: 150px;
     height: auto;
@@ -274,7 +279,7 @@ footer p {
 
 .employees figure {
     display: grid;
-    justify-items: center;
+    place-items: center;
 }
 
 .employees figcaption {
@@ -323,4 +328,36 @@ footer p {
 
 .label-narrow {
     grid-template-columns: 1fr 3fr;
+}
+
+.cards {
+    width: 100%;
+    padding: 0 0.25rem 1rem;
+    margin: 1rem auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    border: var(--gray-border);
+    border-radius: var(--border-radius-image);
+    background-color: var(--white-text-color);
+}
+
+.cards h2 {
+    grid-column: span 5;
+}
+
+.cards figure {
+    display: grid;
+    place-items: center;
+}
+
+.cards img {
+    width: 200px;
+    height: auto;
+    border-radius: var(--border-radius-image);
+    box-shadow: var(--small-shadow);
+}
+
+.cards figcaption {
+    text-align: center;
 }
