@@ -358,6 +358,39 @@ footer p {
     box-shadow: var(--small-shadow);
 }
 
-.cards figcaption {
+.cards figcaption,
+.cards p {
     text-align: center;
+    justify-content: center;
+    font-size: 0.9rem;
+}
+
+.cards figcaption {
+    font-size: 1.25rem;
+    margin-top: 0.75rem;
+    font-weight: 600;
+}
+
+.cards a {
+    width: 50%;
+    grid-row: 3;
+    grid-column: span 3;
+    justify-self: center;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+    border: 1px solid var(--primary-color);
+    border-radius: 0.5rem;
+    box-shadow: var(--small-shadow);
+    background-color: var(--secondary-color);
+    cursor: pointer;
+    color: var(--white-text-color);
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+.cards a:hover,
+.cards a:focus-visible {
+    background-color: var(--primary-color);
+    color: var(--white-text-color);
 }
