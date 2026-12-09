@@ -29,19 +29,8 @@ body {
     color: var(--primary-color);
 }
 
-header,
-footer {
-    max-width: 100%;
-    margin: 0 auto;
-}
-
-main {
-    margin: 0 auto;
-}
-
 header {
     background: var(--linear-gradient-background);
-    margin-bottom: 0.5rem;
     display: grid;
     grid-template-columns: 125px 450px;
     align-items: center;
@@ -51,8 +40,6 @@ header {
 header img {
     width: 125px;
     margin: 0.5rem;
-    border-radius: var(--border-radius-image);
-    box-shadow: var(--small-shadow);
 }
 
 header ul {
@@ -61,7 +48,6 @@ header ul {
 }
 
 header li {
-    color: var(--white-text-color);
     flex: 1 1 auto;
 }
 
@@ -123,7 +109,6 @@ textarea {
 
 button {
     justify-self: center;
-    padding: 0.5rem;
     font-weight: 600;
     border: 1px solid var(--primary-color);
     box-shadow: var(--small-shadow);
@@ -135,12 +120,18 @@ button {
 button:hover,
 button:focus-visible {
     background-color: var(--primary-color);
-    color: var(--white-text-color);
 }
 
 section {
     width: 840px;
     margin: 0 auto;
+    border: var(--gray-border);
+    border-radius: var(--border-radius-image);
+    background-color: var(--white-text-color);
+    display: grid;
+    margin: 1rem auto;
+    justify-items: center;
+    padding: 0 0.25rem 1rem;
 }
 
 nav,
@@ -150,11 +141,18 @@ article {
     padding: 8px;
 }
 
+img {
+    height: auto;
+    border-radius: var(--border-radius-image);
+    box-shadow: var(--small-shadow);
+}
+
 footer {
     background: var(--linear-gradient-background);
     display: grid;
     grid-template-columns: 175px 1fr 175px;
     align-items: center;
+    margin-top: 2rem;
 }
 
 footer p {
@@ -166,6 +164,8 @@ footer p {
 
 .hero {
     position: relative;
+    display: flex;
+    justify-content: center;
 }
 
 .hero img {
@@ -173,11 +173,12 @@ footer p {
     width: 100%;
     height: 500px;
     object-fit: cover;
+    border-radius: 0;
 }
 
 .hero h1 {
     position: absolute;
-    top: 10px;
+    top: 1.5rem;
     width: 100%;
     padding: 16px;
     opacity: 0.9;
@@ -187,10 +188,10 @@ footer p {
 
 .hero article {
     max-width: 840px;
-    height: 7.5rem;
+    height: 8rem;
     position: absolute;
-    bottom: 1rem;
-    padding: 2px;
+    bottom: 0.5rem;
+    padding: 0.1rem;
     opacity: 0.85;
     color: var(--white-text-color);
     background: var(--primary-color);
@@ -204,19 +205,12 @@ footer p {
     width: 80px;
     margin: 1.25rem 1.5rem 1.25rem 0.75rem;
     border-radius: 35%;
-    box-shadow: var(--small-shadow);
 }
 
 .history {
-    width: 100%;
     padding: 0;
-    margin: 1rem auto;
-    display: grid;
     grid-template-columns: 1fr 200px 1fr;
     align-items: center;
-    border: var(--gray-border);
-    border-radius: var(--border-radius-image);
-    background-color: var(--white-text-color);
 }
 
 .history h2 {
@@ -231,21 +225,13 @@ footer p {
 
 .history img {
     width: 200px;
-    height: auto;
-    border-radius: var(--border-radius-image);
-    box-shadow: var(--small-shadow);
 }
 
 .adventures {
-    width: 100%;
     padding: 0 0.25rem 1rem;
     margin: 1rem auto;
-    display: grid;
     grid-template-columns: repeat(5, 1fr);
     justify-items: center;
-    border: var(--gray-border);
-    border-radius: var(--border-radius-image);
-    background-color: var(--white-text-color);
 }
 
 .adventures h2 {
@@ -259,9 +245,6 @@ footer p {
 
 .adventures img {
     width: 150px;
-    height: auto;
-    border-radius: var(--border-radius-image);
-    box-shadow: var(--small-shadow);
 }
 
 .adventures figcaption {
@@ -269,24 +252,12 @@ footer p {
 }
 
 .employees {
-    width: 80%;
-    padding: 0 0.25rem 1rem;
-    margin: 1rem auto;
-    display: grid;
+    max-width: 600px;
     grid-template-columns: 1fr 1fr 1fr;
-    justify-items: center;
-    border: var(--gray-border);
-    border-radius: var(--border-radius-image);
-    background-color: var(--white-text-color);
 }
 
 .employees h2 {
     grid-column: span 3;
-}
-
-.employees img {
-    border-radius: var(--border-radius-image);
-    box-shadow: var(--small-shadow);
 }
 
 .employees figure {
@@ -311,7 +282,11 @@ footer p {
 
 .socialmedia img {
     width: 30px;
-    height: auto;
+    box-shadow: none;
+}
+
+.company-information {
+    margin: 1rem auto;
 }
 
 .company-information p {
@@ -323,6 +298,8 @@ footer p {
 }
 
 .map-form {
+    width: 840px;
+    margin: 2rem auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
@@ -343,15 +320,7 @@ footer p {
 }
 
 .cards {
-    width: 100%;
-    padding: 0 0.25rem 1rem;
-    margin: 1rem auto;
-    display: grid;
     grid-template-columns: repeat(3, 1fr);
-    justify-items: center;
-    border: var(--gray-border);
-    border-radius: var(--border-radius-image);
-    background-color: var(--white-text-color);
 }
 
 .cards h2 {
@@ -365,15 +334,11 @@ footer p {
 
 .cards img {
     width: 200px;
-    height: auto;
-    border-radius: var(--border-radius-image);
-    box-shadow: var(--small-shadow);
 }
 
 .cards figcaption,
 .cards p {
     text-align: center;
-    justify-content: center;
     font-size: 0.9rem;
 }
 
@@ -396,7 +361,6 @@ footer p {
     box-shadow: var(--small-shadow);
     color: var(--white-text-color);
     background-color: var(--secondary-color);
-    cursor: pointer;
     text-decoration: none;
     font-size: 1.5rem;
 }
@@ -404,14 +368,9 @@ footer p {
 .cards a:hover,
 .cards a:focus-visible {
     background-color: var(--primary-color);
-    color: var(--white-text-color);
 }
 
 .newsletter {
     width: 30rem;
     padding: 1rem;
-    margin: 1rem auto 2.5rem;
-    border: var(--gray-border);
-    border-radius: var(--border-radius-image);
-    background-color: var(--white-text-color);
 }
