@@ -12,7 +12,7 @@
         sans-serif;
     --body-font: Arial,
         sans-serif;
-    --border-radius-image: 10px;
+    --border-radius: 10px;
     --gray-border: 1px solid hsla(0, 0%, 50%, 1);
     --small-shadow: 2px 2px 2px hsla(0, 0%, 0%, 0.5);
     --linear-gradient-background: linear-gradient(315deg, var(--secondary-color), var(--primary-color));
@@ -99,16 +99,17 @@ button {
     font-family: var(--body-font);
 }
 
-input[type="checkbox"] {
+input[type="checkbox"],
+input[type="radio"] {
     width: 1.25rem;
     height: 1.25rem;
 }
 
 textarea {
-    max-width: 370px;
-    max-height: 200px;
+    max-width: 395px;
+    max-height: 250px;
     min-width: 100px;
-    min-height: 30px;
+    min-height: 40px;
 }
 
 button {
@@ -122,8 +123,25 @@ button {
 }
 
 button:hover,
-button:focus-visible {
+button:focus-visible,
+.link-button:hover,
+.link-button:focus-visible {
     background-color: var(--primary-color);
+}
+
+.link-button {
+    width: 50%;
+    justify-self: center;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--small-shadow);
+    color: var(--white-text-color);
+    background-color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 1.5rem;
 }
 
 section {
@@ -131,7 +149,7 @@ section {
     padding: 0 0.5rem 1rem;
     margin: 1rem auto;
     border: var(--gray-border);
-    border-radius: var(--border-radius-image);
+    border-radius: var(--border-radius);
     background-color: var(--white-text-color);
     display: grid;
     justify-items: center;
@@ -145,7 +163,7 @@ p {
 
 img {
     height: auto;
-    border-radius: var(--border-radius-image);
+    border-radius: var(--border-radius);
     box-shadow: var(--small-shadow);
 }
 
@@ -321,6 +339,17 @@ footer p {
     grid-template-columns: 1fr 3fr;
 }
 
+fieldset legend {
+    float: left;
+    width: 30%;
+    padding: 1.5rem 0;
+}
+
+.radio-options {
+    float: left;
+    width: 70%;
+}
+
 /* Home */
 .cards {
     grid-template-columns: repeat(3, 1fr);
@@ -346,29 +375,91 @@ footer p {
     font-weight: 600;
 }
 
-.cards a {
-    width: 50%;
+.cards .link-button {
     grid-row: 4;
     grid-column: span 3;
-    justify-self: center;
-    padding: 1rem;
-    margin: 1rem;
-    text-align: center;
-    border: 1px solid var(--primary-color);
-    border-radius: 0.5rem;
-    box-shadow: var(--small-shadow);
-    color: var(--white-text-color);
-    background-color: var(--secondary-color);
-    text-decoration: none;
-    font-size: 1.5rem;
-}
-
-.cards a:hover,
-.cards a:focus-visible {
-    background-color: var(--primary-color);
 }
 
 .newsletter {
     max-width: 420px;
     padding: 1rem;
+    0.5rem
+}
+
+/* Trips */
+.trips {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.25rem;
+}
+
+.trips h1 {
+    grid-column: span 3;
+    margin: 1rem auto;
+}
+
+.trips article {
+    text-align: center;
+    border: var(--gray-border);
+    border-radius: var(--border-radius);
+    padding: 1.5rem 0.5rem;
+    margin: 0.5rem;
+}
+
+.trips h2 {
+    color: var(--primary-color);
+    font-size: larger;
+    padding-bottom: 0;
+}
+
+.trips p {
+    padding: 0;
+    margin: 0.5rem 0;
+}
+
+.trips img {
+    width: 200px;
+}
+
+.trips ul {
+    list-style-position: inside;
+}
+
+.table {
+    padding: 1.5rem;
+
+}
+
+table {
+    border-collapse: collapse;
+    border: var(--gray-border);
+}
+
+thead {
+    background-color: var(--primary-color);
+    color: var(--white-text-color);
+}
+
+th,
+td {
+    border: var(--gray-border);
+    font-size: large;
+    padding: 0.75rem;
+    text-align: center;
+}
+
+table caption {
+    color: var(--accent-color);
+    font-size: x-large;
+    font-weight: 600;
+    padding-bottom: 1rem;
+}
+
+tbody tr:hover {
+    background-color: #dddddd;
+}
+
+#lonely-button {
+    max-width: calc(var(--max-width) / 2);
+    display: block;
+    margin: 1.5rem auto;
 }
