@@ -16,8 +16,10 @@
     --gray-border: 1px solid hsla(0, 0%, 50%, 1);
     --small-shadow: 2px 2px 2px hsla(0, 0%, 0%, 0.5);
     --linear-gradient-background: linear-gradient(315deg, var(--secondary-color), var(--primary-color));
+    --max-width: 840px;
 }
 
+/* General */
 * {
     margin: 0;
     padding: 0;
@@ -29,6 +31,7 @@ body {
     color: var(--primary-color);
 }
 
+/* Header */
 header {
     background: var(--linear-gradient-background);
     display: grid;
@@ -57,6 +60,7 @@ header a {
     font-size: 1.25rem;
 }
 
+/* Main */
 h1,
 h2 {
     font-family: var(--heading-font);
@@ -123,20 +127,18 @@ button:focus-visible {
 }
 
 section {
-    width: 840px;
-    margin: 0 auto;
+    max-width: var(--max-width);
+    padding: 0 0.5rem 1rem;
+    margin: 1rem auto;
     border: var(--gray-border);
     border-radius: var(--border-radius-image);
     background-color: var(--white-text-color);
     display: grid;
-    margin: 1rem auto;
     justify-items: center;
-    padding: 0 0.25rem 1rem;
 }
 
 nav,
-p,
-article {
+p {
     margin: 16px;
     padding: 8px;
 }
@@ -147,6 +149,12 @@ img {
     box-shadow: var(--small-shadow);
 }
 
+figure {
+    display: grid;
+    place-items: center;
+}
+
+/* Footer */
 footer {
     background: var(--linear-gradient-background);
     display: grid;
@@ -162,6 +170,21 @@ footer p {
 
 /* Classes */
 
+/* General */
+.socialmedia {
+    display: flex;
+    column-gap: 10px;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia img {
+    width: 30px;
+    box-shadow: none;
+}
+
 .hero {
     position: relative;
     display: flex;
@@ -171,7 +194,7 @@ footer p {
 .hero img {
     display: block;
     width: 100%;
-    height: 500px;
+    height: 600px;
     object-fit: cover;
     border-radius: 0;
 }
@@ -186,8 +209,9 @@ footer p {
     color: var(--white-text-color);
 }
 
-.hero article {
-    max-width: 840px;
+/* About */
+.client-opinion {
+    max-width: var(--max-width);
     height: 8rem;
     position: absolute;
     bottom: 0.5rem;
@@ -199,7 +223,7 @@ footer p {
     box-shadow: var(--small-shadow);
 }
 
-.hero article img {
+.client-opinion img {
     height: 5rem;
     float: right;
     width: 80px;
@@ -228,19 +252,11 @@ footer p {
 }
 
 .adventures {
-    padding: 0 0.25rem 1rem;
-    margin: 1rem auto;
     grid-template-columns: repeat(5, 1fr);
-    justify-items: center;
 }
 
 .adventures h2 {
     grid-column: span 5;
-}
-
-.adventures figure {
-    display: grid;
-    place-items: center;
 }
 
 .adventures img {
@@ -251,6 +267,7 @@ footer p {
     text-align: center;
 }
 
+/* Contact */
 .employees {
     max-width: 600px;
     grid-template-columns: 1fr 1fr 1fr;
@@ -260,29 +277,10 @@ footer p {
     grid-column: span 3;
 }
 
-.employees figure {
-    display: grid;
-    place-items: center;
-}
-
 .employees figcaption {
     width: 140px;
     text-align: center;
     padding-top: 0.5rem;
-}
-
-.socialmedia {
-    display: flex;
-    column-gap: 10px;
-}
-
-.socialmedia a {
-    text-decoration: none;
-}
-
-.socialmedia img {
-    width: 30px;
-    box-shadow: none;
 }
 
 .company-information {
@@ -298,11 +296,15 @@ footer p {
 }
 
 .map-form {
-    width: 840px;
-    margin: 2rem auto;
+    max-width: var(--max-width);
+    margin: 3rem auto;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
+}
+
+.map-form fieldset {
+    border: none;
 }
 
 .for-item {
@@ -319,17 +321,13 @@ footer p {
     grid-template-columns: 1fr 3fr;
 }
 
+/* Home */
 .cards {
     grid-template-columns: repeat(3, 1fr);
 }
 
 .cards h2 {
     grid-column: span 3;
-}
-
-.cards figure {
-    display: grid;
-    place-items: center;
 }
 
 .cards img {
@@ -350,7 +348,7 @@ footer p {
 
 .cards a {
     width: 50%;
-    grid-row: 3;
+    grid-row: 4;
     grid-column: span 3;
     justify-self: center;
     padding: 1rem;
@@ -371,6 +369,6 @@ footer p {
 }
 
 .newsletter {
-    width: 30rem;
+    max-width: 420px;
     padding: 1rem;
 }
